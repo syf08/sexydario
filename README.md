@@ -1,5 +1,14 @@
 # Sexydario
 
+> [!IMPORTANT]
+> **网页来源：Bilibili UP 主 [NBPeople](https://space.bilibili.com/689213700) 的视频**
+>
+> [《【五补】Claude网页设计！可互动肥美的达里奥！》](https://www.bilibili.com/video/BV1KpySz2EJX/?vd_source=e880e4fd7557279bfb91a5ff7c93473e#reply321561938049)
+>
+> **原作者提供的素材来源：** [https://b23.tv/L4NkciG](https://b23.tv/L4NkciG)
+>
+> 原始创意、页面设计及相关素材归原作者所有。本仓库用于展示、整理并接受社区改进。
+
 一个可交互的 Live2D 软体对象展示页面。
 
 线上地址：[sexydario.pages.dev](https://sexydario.pages.dev)
