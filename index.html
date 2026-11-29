@@ -66,7 +66,7 @@ button {
   min-height: 720px;
   flex-direction: column;
   overflow: hidden;
-  padding: clamp(18px, 2.2vw, 32px) clamp(18px, 3vw, 46px) 20px;
+  padding: clamp(20px, 2.4vw, 34px) clamp(20px, 3.4vw, 52px) 20px;
 }
 
 .topbar {
@@ -75,8 +75,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 40px;
-  padding-bottom: 16px;
+  min-height: 42px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -97,59 +97,6 @@ button {
   border-radius: 50%;
   background: var(--brand-red);
   box-shadow: 0 0 0 4px rgba(209, 31, 39, 0.08);
-}
-
-.daroio-wordmark {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  color: #0d0c0b;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-weight: 500;
-  letter-spacing: 0.045em;
-  line-height: 0.92;
-  text-transform: none;
-  white-space: nowrap;
-}
-
-.daroio-wordmark--hero {
-  margin: 0 0 clamp(2px, 0.7vh, 8px) -0.035em;
-  padding: 0.1em 0 0.16em;
-  font-size: clamp(78px, 11.5vh, 112px);
-  letter-spacing: 0.055em;
-}
-
-.daroio-wordmark__first-o {
-  position: relative;
-  display: inline-block;
-}
-
-.daroio-wordmark__cross {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  z-index: 2;
-  width: clamp(2px, 0.038em, 4px);
-  height: 1.45em;
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-}
-
-.daroio-wordmark__cross::before,
-.daroio-wordmark__cross::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 100%;
-  height: 100%;
-  border-radius: 999px;
-  background: var(--brand-red);
-  transform: translate(-50%, -50%) rotate(24deg);
-}
-
-.daroio-wordmark__cross::after {
-  transform: translate(-50%, -50%) rotate(-24deg);
 }
 
 .brand-caption {
@@ -189,21 +136,29 @@ button {
   z-index: 2;
   display: grid;
   flex: 1;
-  grid-template-columns: minmax(340px, 430px) minmax(0, 1fr);
-  gap: clamp(28px, 4vw, 72px);
+  grid-template-columns: minmax(350px, 460px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 92px);
   width: min(100%, 1510px);
   min-height: 0;
   margin: 0 auto;
-  padding: clamp(20px, 3.2vh, 38px) 0 14px;
+  padding: clamp(24px, 4vh, 48px) 0 18px;
 }
 
 .copy-column {
   position: relative;
   z-index: 5;
   display: flex;
+  min-height: 0;
   flex-direction: column;
   align-items: flex-start;
-  padding-top: clamp(8px, 1.5vh, 18px);
+  padding-top: clamp(6px, 1vh, 12px);
+}
+
+.intro {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .brand-lockup {
@@ -215,7 +170,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin: 0 0 clamp(8px, 1.3vh, 14px);
+  margin: 0 0 clamp(13px, 1.8vh, 20px);
   color: rgba(23, 21, 18, 0.54);
   font-size: 9px;
   font-weight: 700;
@@ -233,30 +188,41 @@ button {
 h1 {
   margin: 0;
   font-family: "Bodoni 72", "Times New Roman", "Songti SC", "STSong", SimSun, serif;
-  font-size: clamp(52px, 4.9vw, 76px);
+  font-size: clamp(58px, 5.7vw, 88px);
   font-weight: 500;
-  letter-spacing: -0.065em;
-  line-height: 0.92;
+  letter-spacing: -0.075em;
+  line-height: 0.88;
 }
 
 h1 span {
   display: block;
-  margin-top: 0.12em;
+  margin-top: 0.18em;
   color: var(--orange);
   font-family: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", sans-serif;
-  font-size: 0.56em;
-  font-weight: 500;
+  font-size: 0.54em;
+  font-weight: 600;
   font-style: normal;
   letter-spacing: -0.04em;
 }
 
 .credit {
-  margin: clamp(16px, 2.3vh, 23px) 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: clamp(20px, 2.7vh, 28px) 0 0;
   color: #49443d;
   font-size: clamp(13px, 1.05vw, 16px);
   font-weight: 600;
   letter-spacing: 0.01em;
   line-height: 1.65;
+}
+
+.credit::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  flex: 0 0 auto;
+  background: var(--orange);
 }
 
 .credit strong {
@@ -269,7 +235,7 @@ h1 span {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
   width: min(100%, 420px);
-  margin-top: clamp(18px, 2.5vh, 25px);
+  margin-top: clamp(22px, 3vh, 30px);
   padding: 4px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -278,7 +244,7 @@ h1 span {
 
 .mode-button {
   min-width: 0;
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 10px;
   border: 0;
   border-radius: 999px;
@@ -305,16 +271,43 @@ h1 span {
 
 .quote-card {
   position: relative;
-  width: min(100%, 330px);
-  margin-top: auto;
-  padding: 18px 20px 20px;
+  width: min(100%, 360px);
+  padding: 20px 22px 22px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 18px;
   background: rgba(250, 248, 243, 0.82);
   box-shadow: 0 20px 54px rgba(56, 43, 28, 0.08);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+}
+
+.copy-rail {
+  position: relative;
+  width: 1px;
+  min-height: 72px;
+  flex: 1;
+  margin: 28px 0 24px 4px;
+  background: linear-gradient(
+    to bottom,
+    var(--line),
+    rgba(23, 21, 18, 0.04) 28%,
+    rgba(23, 21, 18, 0.04) 72%,
+    var(--line)
+  );
+}
+
+.copy-rail::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 0 5px rgba(241, 90, 37, 0.08);
+  transform: translate(-50%, -50%);
 }
 
 .quote-card::after {
@@ -369,7 +362,7 @@ h1 span {
   max-width: 270px;
   margin: 14px 0 0;
   font-family: "Songti SC", "STSong", SimSun, serif;
-  font-size: clamp(18px, 1.5vw, 22px);
+  font-size: clamp(19px, 1.55vw, 23px);
   line-height: 1.46;
   letter-spacing: -0.02em;
 }
@@ -419,21 +412,6 @@ h1 span {
   border: 1px dashed rgba(23, 21, 18, 0.07);
   border-radius: 50%;
   transform: translate(-50%, -50%) rotate(17deg);
-}
-
-.watermark {
-  position: absolute;
-  left: 50%;
-  top: 48%;
-  z-index: -4;
-  color: rgba(23, 21, 18, 0.03);
-  font-family: "Times New Roman", serif;
-  font-size: min(29vw, 430px);
-  line-height: 0.7;
-  letter-spacing: -0.1em;
-  transform: translate(-50%, -50%);
-  white-space: nowrap;
-  user-select: none;
 }
 
 .live2d-shell {
@@ -622,7 +600,7 @@ h1 span {
   display: flex;
   align-items: center;
   gap: 16px;
-  min-height: 34px;
+  min-height: 38px;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 8px;
@@ -673,41 +651,34 @@ h1 span {
   .showcase {
     grid-template-columns: minmax(0, 1fr);
     align-content: start;
-    gap: 14px;
-    padding-top: 22px;
+    gap: clamp(24px, 4vw, 38px);
+    width: min(100%, 820px);
+    padding-top: 28px;
   }
 
   .copy-column {
     display: contents;
   }
 
-  .brand-lockup {
+  .intro {
     order: 1;
     width: 100%;
   }
 
-  h1 {
-    order: 2;
-  }
-
-  .credit {
-    order: 3;
-  }
-
-  .mode-control {
-    order: 4;
-  }
-
   .quote-card {
-    order: 6;
-    width: min(100%, 340px);
+    order: 3;
+    width: min(100%, 420px);
     margin-top: 0;
   }
 
   .hero {
-    order: 5;
-    min-height: 620px;
-    margin-top: -10px;
+    order: 2;
+    min-height: clamp(520px, 76vw, 680px);
+    margin-top: -6px;
+  }
+
+  .copy-rail {
+    display: none;
   }
 
   .orbit-line {
@@ -730,25 +701,22 @@ h1 span {
   }
 
   .showcase {
-    padding-top: 20px;
-  }
-
-  .daroio-wordmark--hero {
-    margin-bottom: 4px;
-    font-size: clamp(72px, 20vw, 92px);
+    gap: 20px;
+    padding-top: 22px;
   }
 
   h1 {
-    font-size: clamp(50px, 15vw, 67px);
+    font-size: clamp(54px, 16vw, 72px);
   }
 
   .credit {
-    margin-top: 18px;
+    margin-top: 20px;
+    font-size: 13px;
   }
 
   .mode-control {
     width: 100%;
-    margin-top: 20px;
+    margin-top: 22px;
   }
 
   .mode-button {
@@ -759,12 +727,12 @@ h1 span {
   }
 
   .quote-card {
-    margin-top: 18px;
+    width: 100%;
   }
 
   .hero {
-    min-height: 500px;
-    margin-top: 2px;
+    min-height: min(126vw, 520px);
+    margin-top: 0;
   }
 
   .orbit {
@@ -823,26 +791,27 @@ h1 span {
 
     <section class="showcase">
       <div class="copy-column">
-        <div class="brand-lockup">
-          <p class="kicker">Interactive soft object</p>
-          <span class="daroio-wordmark daroio-wordmark--hero" role="img" aria-label="daroio">
-            <span aria-hidden="true">dar<span class="daroio-wordmark__first-o">o<span class="daroio-wordmark__cross"></span></span>io</span>
-          </span>
-        </div>
-        <h1>达里奥<span>飞机杯预览</span></h1>
-        <p class="credit"><strong>zgl52（累总)+v4.1flash制作。</strong></p>
+        <div class="intro">
+          <div class="brand-lockup">
+            <p class="kicker">Interactive soft object</p>
+          </div>
+          <h1>达里奥<span>飞机杯预览</span></h1>
+          <p class="credit"><strong>zgl52（累总)+v4.1flash制作。</strong></p>
 
-        <div class="mode-control" role="group" aria-label="状态模式">
-          <button class="mode-button is-active" type="button" data-mode="standard" aria-pressed="true">
-            标准模式
-          </button>
-          <button class="mode-button" type="button" data-mode="alarm" aria-pressed="false">
-            流汗模式
-          </button>
-          <button class="mode-button" type="button" data-mode="tongue" aria-pressed="false">
-            吐舌模式
-          </button>
+          <div class="mode-control" role="group" aria-label="状态模式">
+            <button class="mode-button is-active" type="button" data-mode="standard" aria-pressed="true">
+              标准模式
+            </button>
+            <button class="mode-button" type="button" data-mode="alarm" aria-pressed="false">
+              流汗模式
+            </button>
+            <button class="mode-button" type="button" data-mode="tongue" aria-pressed="false">
+              吐舌模式
+            </button>
+          </div>
         </div>
+
+        <div class="copy-rail" aria-hidden="true"></div>
 
         <article class="quote-card">
           <div class="card-label">
@@ -854,7 +823,6 @@ h1 span {
       </div>
 
       <div class="hero">
-        <div class="watermark" aria-hidden="true">daroio</div>
         <div class="orbit-line" aria-hidden="true"></div>
         <div class="orbit" aria-hidden="true"></div>
 
