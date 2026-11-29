@@ -32,7 +32,7 @@ python -m http.server 8000
 本项目通过 Cloudflare Pages 的 GitHub 集成部署：
 
 - Production branch: `main`
-- Build command: `exit 0`
+- Build command: 留空或填写 `exit 0`
 - Build output directory: `/`
 
 合并到 `main` 后，Cloudflare Pages 会自动更新线上页面。
